@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: ecom-monolith
+
+
+  datasource:
+    url: jdbc:postgres://localhost:5432/user_db
+    username: user
+    password: user_pass
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+
